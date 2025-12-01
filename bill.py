@@ -1,5 +1,5 @@
 def bill_counter():
-    print("\n======= Bill Counting App =======\n")
+    print("\n======= Bill yjuuCounting App =======\n")
 
     items = []
     TAX_RATE = 0.05   # 5% tax (you can change it)
